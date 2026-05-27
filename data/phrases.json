@@ -1,0 +1,108 @@
+{
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "인사",
+      "emoji": "👋",
+      "phrases": [
+        {"de": "Hallo!", "ko": "안녕!", "note": "친한 사이"},
+        {"de": "Guten Morgen!", "ko": "좋은 아침!", "note": "오전"},
+        {"de": "Guten Tag!", "ko": "안녕하세요!", "note": "낮 시간"},
+        {"de": "Guten Abend!", "ko": "좋은 저녁!", "note": "저녁"},
+        {"de": "Gute Nacht!", "ko": "잘 자!", "note": "잠들기 전"},
+        {"de": "Auf Wiedersehen!", "ko": "안녕히 가세요", "note": "정식"},
+        {"de": "Tschüss!", "ko": "잘 가!", "note": "친한 사이"},
+        {"de": "Bis bald!", "ko": "곧 보자!", "note": ""},
+        {"de": "Bis morgen!", "ko": "내일 봐!", "note": ""},
+        {"de": "Wie geht's?", "ko": "어떻게 지내?", "note": "친한 사이"},
+        {"de": "Wie geht es Ihnen?", "ko": "어떻게 지내세요?", "note": "정식"},
+        {"de": "Mir geht's gut, danke.", "ko": "잘 지내요, 감사합니다", "note": ""}
+      ]
+    },
+    {
+      "id": "introduce",
+      "name": "자기소개",
+      "emoji": "🤝",
+      "phrases": [
+        {"de": "Ich heiße ...", "ko": "제 이름은 ...입니다", "note": ""},
+        {"de": "Mein Name ist ...", "ko": "제 이름은 ...입니다", "note": "정식"},
+        {"de": "Wie heißt du?", "ko": "이름이 뭐야?", "note": "친한 사이"},
+        {"de": "Wie heißen Sie?", "ko": "성함이 어떻게 되세요?", "note": "정식"},
+        {"de": "Ich komme aus Korea.", "ko": "한국에서 왔어요", "note": ""},
+        {"de": "Woher kommen Sie?", "ko": "어디서 오셨어요?", "note": ""},
+        {"de": "Ich wohne in Berlin.", "ko": "베를린에 살아요", "note": ""},
+        {"de": "Ich bin 30 Jahre alt.", "ko": "30살입니다", "note": ""},
+        {"de": "Ich spreche ein bisschen Deutsch.", "ko": "독일어 조금 해요", "note": ""},
+        {"de": "Freut mich!", "ko": "만나서 반가워요!", "note": ""}
+      ]
+    },
+    {
+      "id": "restaurant",
+      "name": "식당",
+      "emoji": "🍽️",
+      "phrases": [
+        {"de": "Einen Tisch für zwei, bitte.", "ko": "2인용 테이블 부탁해요", "note": ""},
+        {"de": "Die Speisekarte, bitte.", "ko": "메뉴판 주세요", "note": ""},
+        {"de": "Was empfehlen Sie?", "ko": "뭐 추천하시나요?", "note": ""},
+        {"de": "Ich nehme das.", "ko": "이걸로 할게요", "note": ""},
+        {"de": "Ich hätte gern ...", "ko": "...로 주세요", "note": "공손"},
+        {"de": "Noch ein Bier, bitte.", "ko": "맥주 한 잔 더 주세요", "note": ""},
+        {"de": "Das schmeckt sehr gut!", "ko": "정말 맛있어요!", "note": ""},
+        {"de": "Die Rechnung, bitte.", "ko": "계산서 주세요", "note": ""},
+        {"de": "Kann ich mit Karte zahlen?", "ko": "카드로 결제 가능해요?", "note": ""},
+        {"de": "Stimmt so.", "ko": "잔돈은 됐어요", "note": "팁 줄 때"}
+      ]
+    },
+    {
+      "id": "directions",
+      "name": "길 묻기",
+      "emoji": "🧭",
+      "phrases": [
+        {"de": "Entschuldigung, wo ist ...?", "ko": "실례합니다, ...가 어디인가요?", "note": ""},
+        {"de": "Wie komme ich zum Bahnhof?", "ko": "기차역에 어떻게 가나요?", "note": ""},
+        {"de": "Geradeaus.", "ko": "직진", "note": ""},
+        {"de": "Nach links.", "ko": "왼쪽으로", "note": ""},
+        {"de": "Nach rechts.", "ko": "오른쪽으로", "note": ""},
+        {"de": "Ist es weit?", "ko": "멀어요?", "note": ""},
+        {"de": "Zu Fuß oder mit dem Bus?", "ko": "걸어서 아니면 버스로?", "note": ""},
+        {"de": "Wo ist die nächste U-Bahn?", "ko": "가장 가까운 지하철역이 어디예요?", "note": ""},
+        {"de": "Ich habe mich verlaufen.", "ko": "길을 잃었어요", "note": ""},
+        {"de": "Können Sie mir helfen?", "ko": "도와주실 수 있나요?", "note": ""}
+      ]
+    },
+    {
+      "id": "shopping",
+      "name": "쇼핑",
+      "emoji": "🛍️",
+      "phrases": [
+        {"de": "Was kostet das?", "ko": "이거 얼마예요?", "note": ""},
+        {"de": "Das ist zu teuer.", "ko": "너무 비싸요", "note": ""},
+        {"de": "Haben Sie das in Größe M?", "ko": "M 사이즈 있어요?", "note": ""},
+        {"de": "Kann ich das anprobieren?", "ko": "입어봐도 돼요?", "note": ""},
+        {"de": "Ich schaue nur.", "ko": "그냥 구경하는 거예요", "note": ""},
+        {"de": "Wo ist die Kasse?", "ko": "계산대 어디예요?", "note": ""},
+        {"de": "Ich nehme das.", "ko": "이걸로 살게요", "note": ""},
+        {"de": "Eine Tüte, bitte.", "ko": "봉투 하나 주세요", "note": ""},
+        {"de": "Gibt es Rabatt?", "ko": "할인 있어요?", "note": ""},
+        {"de": "Können Sie das einpacken?", "ko": "포장해주실 수 있나요?", "note": ""}
+      ]
+    },
+    {
+      "id": "emergency",
+      "name": "응급/도움",
+      "emoji": "🆘",
+      "phrases": [
+        {"de": "Hilfe!", "ko": "도와주세요!", "note": ""},
+        {"de": "Rufen Sie die Polizei!", "ko": "경찰을 불러주세요!", "note": ""},
+        {"de": "Ich brauche einen Arzt.", "ko": "의사가 필요해요", "note": ""},
+        {"de": "Wo ist das Krankenhaus?", "ko": "병원이 어디예요?", "note": ""},
+        {"de": "Mir ist schlecht.", "ko": "속이 안 좋아요", "note": ""},
+        {"de": "Ich habe Kopfschmerzen.", "ko": "머리가 아파요", "note": ""},
+        {"de": "Ich verstehe nicht.", "ko": "이해 못 하겠어요", "note": ""},
+        {"de": "Sprechen Sie Englisch?", "ko": "영어 하세요?", "note": ""},
+        {"de": "Können Sie das wiederholen?", "ko": "다시 말씀해주실래요?", "note": ""},
+        {"de": "Können Sie langsamer sprechen?", "ko": "천천히 말씀해주실래요?", "note": ""}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#ffeae0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Deutsch">
+  <title>Mein Deutsch</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- 폰트: Quicksand (영문, 둥글둥글) + Gowun Dodum (한글, 귀여움) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ====== 헤더 ====== -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="app-title">🌱 Mein <span class="accent">Deutsch</span></div>
+      <div class="header-actions">
+        <button class="header-meta" data-screen="stats" id="header-stats-btn" title="학습 통계 보기">🔥 <span id="streak-count">1</span>일째 →</button>
+        <button class="header-icon-btn" data-screen="mywords" title="내 단어">➕</button>
+        <button class="header-icon-btn" data-screen="settings" title="설정">⚙️</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== 메인 ====== -->
+  <main id="app-main">
+
+    <!-- ===== 화면 1: 홈 ===== -->
+    <section id="screen-home" class="screen active">
+      <div class="hero">
+        <p class="greeting" id="greeting">Guten Tag! 👋</p>
+        <p class="hero-sub">
+          오늘 복습할 단어가 <span id="due-count" class="hero-number">0</span>개 있어요
+        </p>
+        <button class="cta-primary" id="start-vocab-btn">
+          학습 시작하기
+          <span class="cta-arrow">→</span>
+        </button>
+      </div>
+
+      <nav class="module-grid">
+        <button class="module-card mod-vocab" data-screen="vocab">
+          <div class="card-icon">📇</div>
+          <div class="card-info">
+            <div class="card-title">단어</div>
+            <div class="card-de">Wortschatz</div>
+            <div class="card-meta"><span id="vocab-total">—</span>개</div>
+          </div>
+        </button>
+
+        <button class="module-card mod-grammar" data-screen="grammar">
+          <div class="card-icon">📐</div>
+          <div class="card-info">
+            <div class="card-title">문법</div>
+            <div class="card-de">Grammatik</div>
+            <div class="card-meta"><span id="grammar-total">—</span>문제</div>
+          </div>
+        </button>
+
+        <button class="module-card mod-phrases" data-screen="phrases">
+          <div class="card-icon">💬</div>
+          <div class="card-info">
+            <div class="card-title">회화</div>
+            <div class="card-de">Redewendungen</div>
+            <div class="card-meta"><span id="phrases-total">—</span>표현</div>
+          </div>
+        </button>
+
+        <button class="module-card mod-reading" data-screen="reading">
+          <div class="card-icon">📖</div>
+          <div class="card-info">
+            <div class="card-title">읽기</div>
+            <div class="card-de">Lesen</div>
+            <div class="card-meta"><span id="reading-total">—</span>편</div>
+          </div>
+        </button>
+      </nav>
+
+      <footer class="home-footer">
+        <p class="footer-quote">오늘도 화이팅! 🌷</p>
+        <p class="footer-attr">한 단어씩 천천히, 꾸준히 ✨</p>
+      </footer>
+    </section>
+
+    <!-- ===== 화면 2: 단어 학습 ===== -->
+    <section id="screen-vocab" class="screen">
+      <!-- 학습 세션 상단: 뒤로 + 진행 표시 + 카운터 -->
+      <div class="study-header">
+        <button class="back-btn" data-screen="home">← 뒤로</button>
+        <div class="progress-dots" id="progress-dots"></div>
+        <div class="progress-count">
+          <span id="progress-current">0</span>/<span id="progress-total">0</span>
+        </div>
+      </div>
+
+      <!-- 학습 중 화면 -->
+      <div id="study-active" hidden>
+        <div class="flashcard" id="flashcard">
+          <!-- 카드 앞면: 독일어만 -->
+          <div class="card-face card-front">
+            <div class="level-badge" id="card-level">A1</div>
+            <div class="card-article" id="card-article">DAS</div>
+            <div class="card-word" id="card-word">Haus</div>
+            <div class="card-plural" id="card-plural">Häuser · 명사</div>
+            <div class="card-hint">👆 탭해서 뜻 보기</div>
+          </div>
+          <!-- 카드 뒷면: 뜻 + 예문 (처음엔 숨겨져있음) -->
+          <div class="card-face card-back" hidden>
+            <div class="level-badge" id="card-level-back">A1</div>
+            <div class="card-meaning" id="card-meaning">집</div>
+            <div class="card-word-small" id="card-word-back">das Haus · Häuser</div>
+            <div class="card-divider"></div>
+            <div class="card-example" id="card-example">
+              <div class="example-de" id="example-de"></div>
+              <div class="example-ko" id="example-ko"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 예문 (앞면에서도 보임 - 빈칸으로) -->
+        <div class="card-example-front" id="example-front-box" hidden>
+          <div class="example-label">EXAMPLE</div>
+          <div class="example-front-text" id="example-front-text"></div>
+        </div>
+
+        <!-- 평가 버튼 (뒷면에서만 보임) -->
+        <div class="rating-buttons" id="rating-buttons" hidden>
+          <button class="rating-btn rate-again" data-rating="again">
+            <span class="rate-emoji">😵</span>
+            <span class="rate-label">다시</span>
+            <span class="rate-time" id="time-again">&lt;1분</span>
+          </button>
+          <button class="rating-btn rate-hard" data-rating="hard">
+            <span class="rate-emoji">😅</span>
+            <span class="rate-label">어려워</span>
+            <span class="rate-time" id="time-hard">6분</span>
+          </button>
+          <button class="rating-btn rate-good" data-rating="good">
+            <span class="rate-emoji">😊</span>
+            <span class="rate-label">좋아</span>
+            <span class="rate-time" id="time-good">1일</span>
+          </button>
+          <button class="rating-btn rate-easy" data-rating="easy">
+            <span class="rate-emoji">😎</span>
+            <span class="rate-label">쉬워</span>
+            <span class="rate-time" id="time-easy">4일</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 빈 큐: 오늘 학습할 게 없을 때 -->
+      <div id="study-empty" class="empty-state" hidden>
+        <span class="empty-icon">🎉</span>
+        <p>오늘 학습할 단어를 모두 끝냈어요!</p>
+        <span class="empty-meta">내일 또 복습할 단어가 등장해요</span>
+        <div class="extra-study-actions">
+          <button class="cta-secondary" id="study-more-new">
+            🌱 새 단어 더 보기
+          </button>
+          <button class="cta-secondary" id="study-review-all">
+            🔄 다 봤던 단어 미리 복습
+          </button>
+        </div>
+      </div>
+
+      <!-- 학습 완료 화면 -->
+      <div id="study-done" class="empty-state" hidden>
+        <span class="empty-icon">✨</span>
+        <p><strong id="done-count">0</strong>개 단어 복습 완료!</p>
+        <p style="font-size: 0.85rem; margin-top: 8px;">잘했어요 🌷</p>
+        <div class="extra-study-actions">
+          <button class="cta-secondary" id="study-more-new-done">
+            🌱 새 단어 더 보기
+          </button>
+          <button class="cta-primary" data-screen="home">홈으로 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 화면 3: 문법 ===== -->
+    <section id="screen-grammar" class="screen">
+      <button class="back-btn" data-screen="home">← 뒤로</button>
+      <h2 class="screen-title">Grammatik <span class="title-ko">문법</span></h2>
+      
+      <div id="grammar-active">
+        <div class="grammar-card">
+          <div class="grammar-progress" id="grammar-progress">1/10</div>
+          <div class="grammar-hint" id="grammar-hint">건물</div>
+          <div class="grammar-word" id="grammar-word">Haus</div>
+          <div class="grammar-ko" id="grammar-ko">집</div>
+          
+          <div class="gender-buttons">
+            <button class="gender-btn btn-der" data-gender="der">der</button>
+            <button class="gender-btn btn-die" data-gender="die">die</button>
+            <button class="gender-btn btn-das" data-gender="das">das</button>
+          </div>
+          
+          <div class="grammar-feedback" id="grammar-feedback" hidden>
+            <span class="grammar-feedback-icon" id="grammar-feedback-icon"></span>
+            <span class="grammar-feedback-text" id="grammar-feedback-text"></span>
+          </div>
+        </div>
+      </div>
+      
+      <div id="grammar-done" class="grammar-done" hidden>
+        <div class="grammar-done-rate" id="grammar-done-rate">0%</div>
+        <div class="grammar-done-stats">
+          <span class="stat-ok">✨ <span id="grammar-done-correct">0</span></span>
+          <span class="stat-no">😅 <span id="grammar-done-wrong">0</span></span>
+        </div>
+        <div id="grammar-mistakes"></div>
+        <button class="cta-primary" id="grammar-restart">다시 도전 🔄</button>
+      </div>
+    </section>
+
+    <!-- ===== 화면 4: 회화 ===== -->
+    <section id="screen-phrases" class="screen">
+      <button class="back-btn" data-screen="home">← 뒤로</button>
+      <h2 class="screen-title">Redewendungen <span class="title-ko">회화</span></h2>
+      <div id="phrases-content"></div>
+    </section>
+
+    <!-- ===== 화면 5: 읽기 ===== -->
+    <section id="screen-reading" class="screen">
+      <button class="back-btn" data-screen="home">← 뒤로</button>
+      <h2 class="screen-title">Lesen <span class="title-ko">읽기</span></h2>
+      <div id="reading-content"></div>
+    </section>
+
+    <!-- ===== 화면 6: 통계 ===== -->
+    <section id="screen-stats" class="screen">
+      <button class="back-btn" data-screen="home">← 뒤로</button>
+      <h2 class="screen-title">Statistik <span class="title-ko">학습 통계</span></h2>
+      <div id="stats-content"></div>
+    </section>
+
+    <!-- ===== 화면 7: 설정 ===== -->
+    <section id="screen-settings" class="screen">
+      <button class="back-btn" data-screen="home">← 뒤로</button>
+      <h2 class="screen-title">Einstellungen <span class="title-ko">설정</span></h2>
+      <div id="settings-content"></div>
+    </section>
+
+    <!-- ===== 화면 8: 내 단어 ===== -->
+    <section id="screen-mywords" class="screen">
+      <button class="back-btn" data-screen="home">← 뒤로</button>
+      <h2 class="screen-title">Meine Wörter <span class="title-ko">내 단어</span></h2>
+      <div id="mywords-content"></div>
+    </section>
+
+  </main>
+
+  <div id="offline-indicator" class="offline-indicator" hidden>오프라인 모드</div>
+
+  <script src="js/srs.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/vocab-store.js"></script>
+  <script src="js/my-words.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/grammar.js"></script>
+  <script src="js/phrases.js"></script>
+  <script src="js/reading.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

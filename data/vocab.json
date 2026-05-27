@@ -1,0 +1,3198 @@
+[
+  {
+    "id": "v0001",
+    "word": "나쁜;schlecht;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0002",
+    "word": "새로운;neu;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0003",
+    "word": "늙은;alt;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0004",
+    "word": "젊은;jung;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0005",
+    "word": "큰;groß;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0006",
+    "word": "작은;klein;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0007",
+    "word": "아름다운;schön;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0008",
+    "word": "싼;billig;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0009",
+    "word": "비싼;teuer;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0010",
+    "word": "어두운;dunkel;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0011",
+    "word": "밝은;hell;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0012",
+    "word": "같이;zusammen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0013",
+    "word": "분리된;getrennt;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0014",
+    "word": "중요한;wichtig;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0015",
+    "word": "피곤한;müde;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "adjective",
+    "level": "A1",
+    "topic": "형용사",
+    "pos": "adjective",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0016",
+    "word": "흰색;weiß;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "color",
+    "level": "A1",
+    "topic": "색깔",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0017",
+    "word": "검정색;schwarz;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "color",
+    "level": "A1",
+    "topic": "색깔",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0018",
+    "word": "빨간색;rot;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "color",
+    "level": "A1",
+    "topic": "색깔",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0019",
+    "word": "파란색 ;blau;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "color",
+    "level": "A1",
+    "topic": "색깔",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0020",
+    "word": "초록색;grün;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "color",
+    "level": "A1",
+    "topic": "색깔",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0021",
+    "word": "노란색;gelb;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "color",
+    "level": "A1",
+    "topic": "색깔",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0022",
+    "word": "다채로운;bunt;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "color",
+    "level": "A1",
+    "topic": "색깔",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0023",
+    "word": "안녕하세요!;Guten Tag!;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "communication",
+    "level": "A1",
+    "topic": "의사소통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0024",
+    "word": "안녕히계세요!;Tschüß!;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "communication",
+    "level": "A1",
+    "topic": "의사소통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0025",
+    "word": "감사합니다!;Danke!;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "communication",
+    "level": "A1",
+    "topic": "의사소통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0026",
+    "word": "…해 주세요.;Bitte!;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "communication",
+    "level": "A1",
+    "topic": "의사소통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0027",
+    "word": "죄송합니다!;Entschuldigung!;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "communication",
+    "level": "A1",
+    "topic": "의사소통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0028",
+    "word": "멈춰! ;Stopp!;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "communication",
+    "level": "A1",
+    "topic": "의사소통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0029",
+    "word": "주의!;Vorsicht!;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "communication",
+    "level": "A1",
+    "topic": "의사소통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0030",
+    "word": "네;ja;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "communication",
+    "level": "A1",
+    "topic": "의사소통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0031",
+    "word": "아니오;nein;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "communication",
+    "level": "A1",
+    "topic": "의사소통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0032",
+    "word": "식당;das Restaurant;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0033",
+    "word": "카페;das Café;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0034",
+    "word": "바;die Bar;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0035",
+    "word": "메뉴;die Speisekarte;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0036",
+    "word": "전채 요리;die Vorspeise;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0037",
+    "word": "주 요리;die Hauptspeise;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0038",
+    "word": "디저트;der Nachtisch;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0039",
+    "word": "계산서;die Rechnung;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0040",
+    "word": "채식;vegetarisch;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0041",
+    "word": "비건;vegan;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0042",
+    "word": "글루텐 없는;glutenfrei;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0043",
+    "word": "생선;der Fisch ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0044",
+    "word": "고기;das Fleisch;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0045",
+    "word": "샐러드;der Salat;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0046",
+    "word": "우유;die Milch;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0047",
+    "word": "치즈;der Käse;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0048",
+    "word": "과일;das Obst;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0049",
+    "word": "야채;das Gemüse;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0050",
+    "word": "견과류;die Nüsse;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0051",
+    "word": "커피;der Kaffee;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0052",
+    "word": "차;der Tee ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0053",
+    "word": "물;das Wasser;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0054",
+    "word": "와인;der Wein;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0055",
+    "word": "맥주;das Bier ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0056",
+    "word": "무알콜;alkoholfrei;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0057",
+    "word": "건배;Prost!;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "food",
+    "level": "A1",
+    "topic": "음식",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0058",
+    "word": "병원;das Krankenhaus;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0059",
+    "word": "약국;die Apotheke;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0060",
+    "word": "진통제;die Schmerzmittel;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0061",
+    "word": "약;das Medikament;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0062",
+    "word": "고통;die Schmerzen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health, body",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0063",
+    "word": "등;der Rücken ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health, body",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0064",
+    "word": "발;der Fuß;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health, body",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0065",
+    "word": "배;der Bauch;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health, body",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0066",
+    "word": "다리;das Bein;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health, body",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0067",
+    "word": "머리;der Kopf;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health, body",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0068",
+    "word": "손;die Hand;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health, body",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0069",
+    "word": "팔;der Arm;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "health, body",
+    "level": "A2",
+    "topic": "건강",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0070",
+    "word": "이 / 둘;zwei ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0071",
+    "word": "삼 / 셋;drei;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0072",
+    "word": "사 / 넷;vier;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0073",
+    "word": "오 / 다섯;fünf;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0074",
+    "word": "육 / 여섯;sechs;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0075",
+    "word": "칠 / 일곱;sieben;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0076",
+    "word": "팔 / 여덟;acht;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0077",
+    "word": "구 / 아홉;neun;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0078",
+    "word": "십 / 열;zehn;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0079",
+    "word": "이십 / 스물;zwanzig;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0080",
+    "word": "오십 / 쉰;fünfzig;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0081",
+    "word": "백;hundert;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0082",
+    "word": "천;tausend;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "numbers",
+    "level": "A1",
+    "topic": "숫자",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0083",
+    "word": "입구;der Eingang ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "orientation",
+    "level": "A1",
+    "topic": "방향",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0084",
+    "word": "출구;der Ausgang;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "orientation",
+    "level": "A1",
+    "topic": "방향",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0085",
+    "word": "거리;die Straße;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "orientation",
+    "level": "A1",
+    "topic": "방향",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0086",
+    "word": "길;der Weg;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "orientation",
+    "level": "A1",
+    "topic": "방향",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0087",
+    "word": "광장;der Platz;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "orientation",
+    "level": "A1",
+    "topic": "방향",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0088",
+    "word": "오른쪽;rechts ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "orientation",
+    "level": "A1",
+    "topic": "방향",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0089",
+    "word": "왼쪽;links;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "orientation",
+    "level": "A1",
+    "topic": "방향",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0090",
+    "word": "직진;geradeaus;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "orientation",
+    "level": "A1",
+    "topic": "방향",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0091",
+    "word": "뒤로;zurück;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "orientation",
+    "level": "A1",
+    "topic": "방향",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0092",
+    "word": "성;der Nachname;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0093",
+    "word": "주소;die Adresse;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0094",
+    "word": "나라;das Land;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0095",
+    "word": "출생지;der Geburtsort;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0096",
+    "word": "생년월일;das Geburtsdatum;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0097",
+    "word": "직업;der Beruf;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0098",
+    "word": "남자;der Mann ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0099",
+    "word": "여자;die Frau;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0100",
+    "word": "성인;der / die Erwachsene;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0101",
+    "word": "아이;das Kind;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "personal-information",
+    "level": "A1",
+    "topic": "개인 정보",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0102",
+    "word": "… 어디예요?;Wo ist …?;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "sentences, questions",
+    "level": "A1",
+    "topic": "필수 표현",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0103",
+    "word": "… 어때요?;Wie …?;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "sentences, questions",
+    "level": "A1",
+    "topic": "필수 표현",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0104",
+    "word": "… 얼마예요?;Wie viel kostet es?;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "sentences, questions",
+    "level": "A1",
+    "topic": "필수 표현",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0105",
+    "word": "얼마나 걸리나요?;Wie lange dauert es?;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "sentences, questions",
+    "level": "A1",
+    "topic": "필수 표현",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0106",
+    "word": "… 있어요?;Gibt es …?;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "sentences, questions",
+    "level": "A1",
+    "topic": "필수 표현",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0107",
+    "word": "… 좋겠어요.;Ich hätte gerne …;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "sentences",
+    "level": "A1",
+    "topic": "필수 표현",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0108",
+    "word": "… 필요해요.;Ich brauche …;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "sentences",
+    "level": "A1",
+    "topic": "필수 표현",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0109",
+    "word": "천만에요;Kein Problem!;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "sentences",
+    "level": "A1",
+    "topic": "필수 표현",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0110",
+    "word": "현금 ;das Geld;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "shopping",
+    "level": "A2",
+    "topic": "쇼핑",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0111",
+    "word": "신용 카드;die Karte (Bankkarte);;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "shopping",
+    "level": "A2",
+    "topic": "쇼핑",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0112",
+    "word": "가방;die Tasche;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "shopping",
+    "level": "A2",
+    "topic": "쇼핑",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0113",
+    "word": "탐폰;der Tampon;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "shopping",
+    "level": "A2",
+    "topic": "쇼핑",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0114",
+    "word": "생리대;die Binde;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "shopping",
+    "level": "A2",
+    "topic": "쇼핑",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0115",
+    "word": "콘돔;das Kondom;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "shopping",
+    "level": "A2",
+    "topic": "쇼핑",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0116",
+    "word": "칫솔;die Zahnbürste;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "shopping",
+    "level": "A2",
+    "topic": "쇼핑",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0117",
+    "word": "도움;die Hilfe;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "shopping",
+    "level": "A2",
+    "topic": "쇼핑",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0118",
+    "word": "경찰;die Polizei;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "shopping",
+    "level": "A2",
+    "topic": "쇼핑",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0119",
+    "word": "아파트;die Wohnung;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0120",
+    "word": "호텔;das Hotel;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0121",
+    "word": "박물관 ;das Museum;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0122",
+    "word": "해변;der Strand;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0123",
+    "word": "숲;der Wald;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0124",
+    "word": "산;der Berg;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0125",
+    "word": "공원;der Park;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0126",
+    "word": "강;der Fluss;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0127",
+    "word": "바다;das Meer;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0128",
+    "word": "호수;der See;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0129",
+    "word": "날씨;das Wetter;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0130",
+    "word": "해;die Sonne ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0131",
+    "word": "비;der Regen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0132",
+    "word": "눈;der Schnee;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0133",
+    "word": "뇌우;das Gewitter;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "surrounding",
+    "level": "A1",
+    "topic": "주변 환경",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0134",
+    "word": "암호;das Passwort;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "technology",
+    "level": "A2",
+    "topic": "기술",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0135",
+    "word": "컴퓨터;der Computer;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "technology",
+    "level": "A2",
+    "topic": "기술",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0136",
+    "word": "콘센트;die Steckdose;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "technology",
+    "level": "A2",
+    "topic": "기술",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0137",
+    "word": "충전하다;aufladen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "technology, verb",
+    "level": "A2",
+    "topic": "기술",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0138",
+    "word": "날;der Tag ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0139",
+    "word": "주;die Woche;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0140",
+    "word": "월;der Monat;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0141",
+    "word": "년;das Jahr ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0142",
+    "word": "월요일;Montag;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0143",
+    "word": "화요일;Dienstag;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0144",
+    "word": "수요일;Mittwoch;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0145",
+    "word": "목요일;Donnerstag;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0146",
+    "word": "금요일;Freitag;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0147",
+    "word": "토요일;Samstag ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0148",
+    "word": "일요일;Sonntag;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0149",
+    "word": "아침에;morgens;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0150",
+    "word": "오후에;nachmittags;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0151",
+    "word": "저녁에;abends;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0152",
+    "word": "밤에;nachts;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0153",
+    "word": "이전에;früher;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0154",
+    "word": "나중에;später;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0155",
+    "word": "정확한;pünktlich;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0156",
+    "word": "늦어진;verspätet;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "time",
+    "level": "A1",
+    "topic": "시간",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0157",
+    "word": "버스;der Bus;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "transport",
+    "level": "A2",
+    "topic": "교통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0158",
+    "word": "자동차;das Auto;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "transport",
+    "level": "A2",
+    "topic": "교통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0159",
+    "word": "전차;die Straßenbahn;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "transport",
+    "level": "A2",
+    "topic": "교통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0160",
+    "word": "택시;das Taxi;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "transport",
+    "level": "A2",
+    "topic": "교통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0161",
+    "word": "자전거;das Fahrrad;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "transport",
+    "level": "A2",
+    "topic": "교통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0162",
+    "word": "걸어서;zu Fuß;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "transport",
+    "level": "A2",
+    "topic": "교통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0163",
+    "word": "기차역;der Bahnhof;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "transport",
+    "level": "A2",
+    "topic": "교통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0164",
+    "word": "버스 터미널;der Busbahnhof;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "transport",
+    "level": "A2",
+    "topic": "교통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0165",
+    "word": "정거장;die Haltestelle;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "transport",
+    "level": "A2",
+    "topic": "교통",
+    "pos": "other",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0166",
+    "word": "방문하다;besuchen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0167",
+    "word": "남다;bleiben;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0168",
+    "word": "필요하다;brauchen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0169",
+    "word": "먹다;essen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0170",
+    "word": "묻다;fragen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0171",
+    "word": "주다;geben;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0172",
+    "word": "가다;gehen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0173",
+    "word": "가지다;haben ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0174",
+    "word": "사다;kaufen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb, shopping",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0175",
+    "word": "할수 있다;können;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0176",
+    "word": "배우다;lernen ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0177",
+    "word": "만들다;machen ;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0178",
+    "word": "잡다;nehmen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0179",
+    "word": "말하다;sagen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0180",
+    "word": "쓰다;schreiben;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0181",
+    "word": "보다;sehen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0182",
+    "word": "이다;sein;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0183",
+    "word": "찾다;suchen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0184",
+    "word": "전화하다;telefonieren;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0185",
+    "word": "마시다;trinken;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0186",
+    "word": "알다;wissen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0187",
+    "word": "…고 싶다;wollen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  },
+  {
+    "id": "v0188",
+    "word": "지불하다;zahlen;;basic",
+    "article": "",
+    "plural": "",
+    "meaning_ko": "verb",
+    "level": "A1",
+    "topic": "동사",
+    "pos": "verb",
+    "examples": [],
+    "srs": {
+      "interval": 0,
+      "ease": 2.5,
+      "nextReview": "2026-05-26",
+      "reps": 0
+    }
+  }
+]
